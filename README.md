@@ -8,5 +8,3 @@
 # understading the fetch command in git hub
 
 # learning about the git merge command 
-
-# check how does the restore command works we will restore it 
