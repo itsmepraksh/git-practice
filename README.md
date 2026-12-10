@@ -1,4 +1,6 @@
 # git-practice
 
 
-# checking the difference using the git diff
+# checking the difference using the git diff - understanding this command working
+
+# checking the difference of "git diff" vs "git diff --staged"
