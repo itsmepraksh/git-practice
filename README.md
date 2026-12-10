@@ -6,3 +6,5 @@
 # checking the difference of "git diff" vs "git diff --staged"
 
 # understading the fetch command in git hub
+
+# learning about the git merge command 
